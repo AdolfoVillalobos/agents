@@ -61,7 +61,11 @@ class InstallTests(unittest.TestCase):
             base = self.config / client / "plugins/cache/work-skills"
             self.assertTrue((base / "personal/1.0.0/skills/code-review/SKILL.md").is_file())
             self.assertTrue((base / "matt-pocock/1.0.0/skills/tdd/SKILL.md").is_file())
-            self.assertEqual(len(list(base.glob("*/1.0.0/skills/*/SKILL.md"))), 70)
+            expected = {(p.parts[-4], p.parent.name)
+                        for p in (self.repo / "modules").glob("*/skills/*/SKILL.md")}
+            installed = {(p.parts[-5], p.parent.name)
+                         for p in base.glob("*/1.0.0/skills/*/SKILL.md")}
+            self.assertEqual(installed, expected)
             self.assertFalse((self.config / client / "skills").exists())
         settings = self.config / ".claude/settings.json"
         before = settings.read_bytes()

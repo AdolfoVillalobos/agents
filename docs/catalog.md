@@ -4,7 +4,7 @@ Cada nombre público incluye el módulo que mantiene la skill. El nombre interno
 
 | Módulo | Skills | Criterio |
 | --- | --- | --- |
-| `personal` | 11 | Propias y adaptadas localmente |
+| `personal` | 12 | Propias y adaptadas localmente |
 | `matt-pocock` | 28 | Importadas de Matt Pocock |
 | `addyosmani` | 25 | Importadas de Addy Osmani |
 | `vercel` | 4 | Importadas de Vercel |
@@ -19,9 +19,10 @@ Cada nombre público incluye el módulo que mantiene la skill. El nombre interno
 | --- | --- | --- |
 | [personal:code-review](../modules/personal/skills/code-review/SKILL.md) | Buscar fallas y contrastar cada hallazgo con evidencia | Draft propio; adaptado del review por standards/spec de `mattpocock/skills` |
 | [personal:diff-minimality](../modules/personal/skills/diff-minimality/SKILL.md) | Simplificar preservando comportamiento | Draft local existente, separado del flujo de publicación |
+| [personal:prepare-for-human-review](../modules/personal/skills/prepare-for-human-review/SKILL.md) | Orientar a quien lee una PR o diff por primera vez | Propia. Toma la perspectiva del reviewer sin contexto y la elección de un visual mínimo de `humanlayer:show-me`. [Casos de evaluación](../modules/personal/skills/prepare-for-human-review/evaluacion.md) |
 | [personal:create-pr](../modules/personal/skills/create-pr/SKILL.md) | Crear un PR draft autoasignado, con título en inglés, descripción breve en español y primera persona cuando corresponde | Draft basado en la versión Fintoc aportada por el usuario y el estudio de 50 PRs de `npcastro`; referencias y casos de evaluación adjuntos |
 
-Estas tres usan instrucciones independientes del proveedor. `create-pr` incluye una referencia de Fintoc con convenciones y ejemplos de redacción. Su estructura fue revisada; su comportamiento todavía debe compararse en tareas reales con cada agente.
+Estas skills usan instrucciones independientes del proveedor. `create-pr` incluye una referencia de Fintoc con convenciones y ejemplos de redacción. Su comportamiento todavía debe compararse en tareas reales con cada agente.
 
 ## Revisiones especializadas
 

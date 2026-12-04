@@ -8,10 +8,11 @@ Instala la colección con `make install` desde el checkout principal. Las skills
 | --- | --- |
 | Cuestionar una implementación | [personal:code-review](modules/personal/skills/code-review/SKILL.md) |
 | Reducir complejidad | [personal:diff-minimality](modules/personal/skills/diff-minimality/SKILL.md) |
-| Preparar un PR entendible | [personal:create-pr](modules/personal/skills/create-pr/SKILL.md) |
+| Saber por dónde empezar a leer un diff | [personal:prepare-for-human-review](modules/personal/skills/prepare-for-human-review/SKILL.md) |
+| Abrir una PR draft | [personal:create-pr](modules/personal/skills/create-pr/SKILL.md) |
 | Dejar comentarios para pegar | [personal:review-comments](modules/personal/skills/review-comments/SKILL.md) |
 
-El [catálogo](docs/catalog.md) reúne las 64 skills de `personal`, `matt-pocock`, `addyosmani`, `vercel`, `anthropic` y `humanlayer`. Las propias y adaptadas viven en `personal`; cada importación conserva su atribución y licencia incluida.
+El [catálogo](docs/catalog.md) reúne las skills de los seis módulos. La [guía de activación](docs/portability.md#activación-y-contexto) explica cuáles se cargan al inicio, por el pedido o por su nombre.
 
 ## Organización
 

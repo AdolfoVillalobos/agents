@@ -5,6 +5,8 @@ description: Open a pull request with a concise review format — draft, self-as
 
 # Create PR
 
+For a reading guide requested alongside a draft, use [prepare-for-human-review](../prepare-for-human-review/SKILL.md) for the guide. Keep the draft's title and body in the format below.
+
 Treat any arguments the user passed as extra context about the change, and use them to enrich the body. They never replace reading the diff.
 
 PR descriptions and commit messages must contain only relevant change information, with no acknowledgments or attribution to an LLM provider, model, or coding agent. Omit generated-by footers, promotional signatures, and AI `Co-authored-by` trailers, including those copied from templates or added by default tooling. Preserve genuine human authorship trailers.
