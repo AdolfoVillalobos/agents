@@ -1,5 +1,7 @@
 # Estado del arte: detectar y quitar "AI slop" en código de agentes (noviembre 2026)
 
+El alcance vigente de la [skill](../modules/personal/skills/slop-removal/SKILL.md) es el código existente del repositorio. Las propuestas sobre diffs documentan la investigación original.
+
 **Fecha de la investigación:** 22 de noviembre de 2026 (America/Santiago).  
 **Para:** Adolfo Villalobos, ingeniería en Fintoc. Objetivo: una skill reutilizable (`SKILL.md`) para Claude Code (`.claude/skills/`) y Codex (`.agents/skills/`), usada desde worktrees de Conductor.  
 **Método:** esta investigación se hizo con búsqueda y fetch en vivo (páginas oficiales, arXiv, GitHub API, HTML de papers). No se inventan métricas ni citas. Donde la fuente es correlacional, o el PDF completo está detrás de un formulario, se dice.

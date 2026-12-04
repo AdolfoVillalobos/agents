@@ -1,8 +1,8 @@
 # Frozen invariants for slop removal
 
-Read this when the scoped diff touches money, payments, ledgers, webhooks, idempotency, authorization, or public contracts.
+Read this when the area under audit handles money, payments, ledgers, webhooks, idempotency, authorization, or public contracts.
 
-Do not modify, inline, or delete logic whose job is any of the following. If cleanup would require touching it, stop and report. You may *report* a violation the diff introduces; you may not "simplify" it away.
+Do not modify, inline, or delete logic whose job is any of the following. If cleanup would require touching it, stop and report. You may *report* an existing violation; you may not "simplify" it away.
 
 Derive the repository's actual representation and guarantees first. This list says what cleanup must not weaken; it does not prescribe a replacement architecture.
 

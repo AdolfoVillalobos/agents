@@ -5,13 +5,13 @@
 1. Sincroniza esta versión del repo y ejecuta `make install` desde su checkout principal. `make install-no-rtk` omite RTK.
 2. Abre una sesión nueva. En Claude Code, prueba `/addyosmani:spec-driven-development`. En Codex, selecciona `addyosmani:spec-driven-development` en el menú de skills.
 
-El plugin registra las 25 skills bajo `addyosmani:<nombre>`. También puedes pedir que el agente lea `modules/addyosmani/skills/spec-driven-development/SKILL.md` de este checkout. [Catálogo completo](catalog.md#colección-de-addy-osmani) y [opciones de instalación](portability.md#instalación).
+El plugin registra 24 skills bajo `addyosmani:<nombre>`. También puedes pedir que el agente lea `modules/addyosmani/skills/spec-driven-development/SKILL.md` de este checkout. [Catálogo completo](catalog.md#colección-de-addy-osmani) y [opciones de instalación](portability.md#instalación).
 
 ## Procedencia y recursos
 
 - Origen: [`addyosmani/agent-skills`](https://github.com/addyosmani/agent-skills).
 - Versión importada: [`aeac41d4d005999432bb7312f7ff06383a91d59d`](https://github.com/addyosmani/agent-skills/commit/aeac41d4d005999432bb7312f7ff06383a91d59d).
-- `modules/addyosmani/skills/` conserva el contenido original, incluidos nombres, scripts y referencias internas. Cada skill añade la licencia MIT original en `LICENSE.txt`.
+- `modules/addyosmani/skills/` conserva los nombres y recursos de origen. La colección usa `personal:code-review` en los flujos que llamaban al review general de Addy. Cada skill añade la licencia MIT original en `LICENSE.txt`.
 - Los siete documentos compartidos viven en `modules/addyosmani/references/`. Viajan dentro del plugin y conservan sus rutas relativas y otra copia de la licencia.
 - `.skill-lock.json` usa claves `addyosmani:<nombre>`. Registra el commit de origen, su ruta original y la ruta local. `skillFolderHash` representa el árbol Git original, antes de añadir la copia local de la licencia.
 

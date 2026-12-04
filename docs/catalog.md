@@ -5,8 +5,8 @@ Cada nombre público incluye el módulo que mantiene la skill. El nombre interno
 | Módulo | Skills | Criterio |
 | --- | --- | --- |
 | `personal` | 13 | Propias y adaptadas localmente |
-| `matt-pocock` | 28 | Importadas de Matt Pocock |
-| `addyosmani` | 25 | Importadas de Addy Osmani |
+| `matt-pocock` | 27 | Importadas de Matt Pocock |
+| `addyosmani` | 24 | Importadas de Addy Osmani |
 | `vercel` | 4 | Importadas de Vercel |
 | `anthropic` | 1 | Importada de Anthropic |
 | `humanlayer` | 1 | Importada de HumanLayer |
@@ -35,7 +35,7 @@ Estas skills usan instrucciones independientes del proveedor. `create-pr` incluy
 | [personal:review-comments](../modules/personal/skills/review-comments/SKILL.md) | Convertir un review ya hecho en comentarios anclados, listos para pegar | Draft propio a partir del paquete `pr-review-assist` y el brief de comentarios aportados el 2026-10-13 |
 | [personal:reduce-pr-risk](../modules/personal/skills/reduce-pr-risk/SKILL.md) | Leer issue, descripción y diff de una PR, estimar qué ejes de riesgo la suben y proponer cómo bajarlo sin sobreingeniería | Draft propio; la referencia copia las rúbricas, señales y regla de combinación del motor de riesgo en `fintoc-com/dexter` (`0593a7e`) y conserva del hilo de Slack del 2026-10-31 solo la guía para dividir PRs; [casos de evaluación](../modules/personal/skills/reduce-pr-risk/evaluacion.md) |
 | [personal:find-refactors](../modules/personal/skills/find-refactors/SKILL.md) | Buscar refactors que abaraten un cambio real, con señales de historia (hotspots, acoplamiento, violaciones de frontera) y verificación adversarial | Draft propio, 2026-11-18, a partir del prompt de lotes de refactor de payments; [referencia de fintoc-rails](../modules/personal/skills/find-refactors/references/fintoc-rails.md) |
-| [personal:slop-removal](../modules/personal/skills/slop-removal/SKILL.md) | Quitar slop de agentes en un diff (helpers reinventados, código muerto, ruido defensivo, tests vacíos) preservando comportamiento; reporta primero y aplica solo con `--apply` | Draft propio, 2026-11-22, a partir de una [investigación del estado del arte](slop-removal-research.md); [invariantes congelados](../modules/personal/skills/slop-removal/references/frozen-invariants.md); [casos de evaluación](../modules/personal/skills/slop-removal/evaluacion.md) |
+| [personal:slop-removal](../modules/personal/skills/slop-removal/SKILL.md) | Auditar código existente del repo o de una ruta, incluso en una rama limpia. Reporta candidatos y aplica solo una selección autorizada | Draft propio, 2026-11-22, a partir de una [investigación del estado del arte](slop-removal-research.md); [invariantes congelados](../modules/personal/skills/slop-removal/references/frozen-invariants.md); [casos de evaluación](../modules/personal/skills/slop-removal/evaluacion.md) |
 
 `personal:code-review` atiende también los pedidos de diseño, QA y preparación para merge. Los tres nombres anteriores quedan como atajos manuales a las mismas guías. `review-comments` convierte los hallazgos en comentarios para pegar. [Procedencia, rúbrica y casos de evaluación](review-skills.md).
 
@@ -81,7 +81,6 @@ Los grupos temáticos siguientes son navegación. Los directorios corresponden a
 | [matt-pocock:implement-spec](../modules/matt-pocock/skills/implement-spec/SKILL.md) | Ejecutar todos los tickets de una spec con subagentes en paralelo |
 | [matt-pocock:tdd](../modules/matt-pocock/skills/tdd/SKILL.md) | Desarrollo guiado por tests |
 | [matt-pocock:diagnosing-bugs](../modules/matt-pocock/skills/diagnosing-bugs/SKILL.md) | Diagnóstico de bugs |
-| [matt-pocock:code-review](../modules/matt-pocock/skills/code-review/SKILL.md) | Revisar cambios contra los standards del repo y la spec; `personal:code-review` es la variante mantenida aquí |
 | [matt-pocock:resolving-merge-conflicts](../modules/matt-pocock/skills/resolving-merge-conflicts/SKILL.md) | Resolver conflictos por intención; retirada en upstream y conservada aquí |
 | [vercel:vercel-composition-patterns](../modules/vercel/skills/vercel-composition-patterns/SKILL.md) | Composición de componentes React |
 
@@ -124,7 +123,7 @@ Los grupos temáticos siguientes son navegación. Los directorios corresponden a
 
 ### Colección de Addy Osmani
 
-Las 25 skills de [`addyosmani/agent-skills`](https://github.com/addyosmani/agent-skills) se importaron desde [`aeac41d`](https://github.com/addyosmani/agent-skills/commit/aeac41d4d005999432bb7312f7ff06383a91d59d). Conservan sus nombres, instrucciones y recursos originales; cada carpeta incluye la licencia MIT de Addy Osmani. Estado: **importadas, sin auditoría de comportamiento ni portabilidad completa**. Las referencias compartidas viven en [`modules/addyosmani/references/`](../modules/addyosmani/references/); traslada el módulo `addyosmani` completo. [Instalación, alcance y comprobaciones](addyosmani-agent-skills.md).
+Las 25 skills de [`addyosmani/agent-skills`](https://github.com/addyosmani/agent-skills) se importaron desde [`aeac41d`](https://github.com/addyosmani/agent-skills/commit/aeac41d4d005999432bb7312f7ff06383a91d59d). Se distribuyen 24. Las llamadas al review general apuntan a `personal:code-review` y cada carpeta incluye la licencia MIT de Addy Osmani. Estado: **importadas, sin auditoría de comportamiento ni portabilidad completa**. Las referencias compartidas viven en [`modules/addyosmani/references/`](../modules/addyosmani/references/); traslada el módulo `addyosmani` completo. [Instalación, alcance y comprobaciones](addyosmani-agent-skills.md).
 
 | Skill | Uso |
 | --- | --- |
@@ -136,7 +135,6 @@ Las 25 skills de [`addyosmani/agent-skills`](https://github.com/addyosmani/agent
 | [addyosmani:incremental-implementation](../modules/addyosmani/skills/incremental-implementation/SKILL.md) | Implementar por incrementos verificables |
 | [addyosmani:test-driven-development](../modules/addyosmani/skills/test-driven-development/SKILL.md) | Trabajar con el ciclo red-green-refactor |
 | [addyosmani:debugging-and-error-recovery](../modules/addyosmani/skills/debugging-and-error-recovery/SKILL.md) | Diagnosticar fallas y recuperar el flujo |
-| [addyosmani:code-review-and-quality](../modules/addyosmani/skills/code-review-and-quality/SKILL.md) | Revisar corrección, claridad, arquitectura, seguridad y rendimiento |
 | [addyosmani:code-simplification](../modules/addyosmani/skills/code-simplification/SKILL.md) | Simplificar preservando comportamiento |
 | [addyosmani:doubt-driven-development](../modules/addyosmani/skills/doubt-driven-development/SKILL.md) | Contrastar decisiones mediante una revisión adversarial independiente |
 | [addyosmani:constraint-driven-development](../modules/addyosmani/skills/constraint-driven-development/SKILL.md) | Definir y comprobar el estándar de calidad del proyecto |
