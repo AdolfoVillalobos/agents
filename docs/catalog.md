@@ -4,7 +4,7 @@ Cada nombre público incluye el módulo que mantiene la skill. El nombre interno
 
 | Módulo | Skills | Criterio |
 | --- | --- | --- |
-| `personal` | 12 | Propias y adaptadas localmente |
+| `personal` | 13 | Propias y adaptadas localmente |
 | `matt-pocock` | 28 | Importadas de Matt Pocock |
 | `addyosmani` | 25 | Importadas de Addy Osmani |
 | `vercel` | 4 | Importadas de Vercel |
@@ -20,6 +20,7 @@ Cada nombre público incluye el módulo que mantiene la skill. El nombre interno
 | [personal:code-review](../modules/personal/skills/code-review/SKILL.md) | Buscar fallas y contrastar cada hallazgo con evidencia | Draft propio; adaptado del review por standards/spec de `mattpocock/skills` |
 | [personal:diff-minimality](../modules/personal/skills/diff-minimality/SKILL.md) | Simplificar preservando comportamiento | Draft local existente, separado del flujo de publicación |
 | [personal:prepare-for-human-review](../modules/personal/skills/prepare-for-human-review/SKILL.md) | Orientar a quien lee una PR o diff por primera vez | Propia. Toma la perspectiva del reviewer sin contexto y la elección de un visual mínimo de `humanlayer:show-me`. [Casos de evaluación](../modules/personal/skills/prepare-for-human-review/evaluacion.md) |
+| [personal:babysit-pr](../modules/personal/skills/babysit-pr/SKILL.md) | Diagnosticar checks y seguir una PR hasta la condición pedida | Propia. Distingue correcciones mecánicas, esperas externas y decisiones del orquestador. [Casos de evaluación](../modules/personal/skills/babysit-pr/evaluacion.md) |
 | [personal:create-pr](../modules/personal/skills/create-pr/SKILL.md) | Crear un PR draft autoasignado, con título en inglés, descripción breve en español y primera persona cuando corresponde | Draft basado en la versión Fintoc aportada por el usuario y el estudio de 50 PRs de `npcastro`; referencias y casos de evaluación adjuntos |
 
 Estas skills usan instrucciones independientes del proveedor. `create-pr` incluye una referencia de Fintoc con convenciones y ejemplos de redacción. Su comportamiento todavía debe compararse en tareas reales con cada agente.
@@ -36,7 +37,7 @@ Estas skills usan instrucciones independientes del proveedor. `create-pr` incluy
 | [personal:find-refactors](../modules/personal/skills/find-refactors/SKILL.md) | Buscar refactors que abaraten un cambio real, con señales de historia (hotspots, acoplamiento, violaciones de frontera) y verificación adversarial | Draft propio, 2026-11-18, a partir del prompt de lotes de refactor de payments; [referencia de fintoc-rails](../modules/personal/skills/find-refactors/references/fintoc-rails.md) |
 | [personal:slop-removal](../modules/personal/skills/slop-removal/SKILL.md) | Quitar slop de agentes en un diff (helpers reinventados, código muerto, ruido defensivo, tests vacíos) preservando comportamiento; reporta primero y aplica solo con `--apply` | Draft propio, 2026-11-22, a partir de una [investigación del estado del arte](slop-removal-research.md); [invariantes congelados](../modules/personal/skills/slop-removal/references/frozen-invariants.md); [casos de evaluación](../modules/personal/skills/slop-removal/evaluacion.md) |
 
-`review-design`, `review-qa` y `review-readiness` son alternativas para pedir un pase específico. `code-review` conserva la revisión general. `review-comments` formatea los hallazgos que sobrevivieron. Si todavía no hay informe, corre antes el pase que corresponda. Comparten [protocolo y rúbrica](../modules/personal/skills/code-review/references/review-protocol.md), con una [referencia de pagos](../modules/personal/skills/code-review/references/payment-invariants.md) que se lee solo cuando aplica. [Procedencia, adaptaciones y casos de evaluación](review-skills.md). Validación estructural; evaluación con modelos pendiente.
+`personal:code-review` atiende también los pedidos de diseño, QA y preparación para merge. Los tres nombres anteriores quedan como atajos manuales a las mismas guías. `review-comments` convierte los hallazgos en comentarios para pegar. [Procedencia, rúbrica y casos de evaluación](review-skills.md).
 
 El draft `review-pr` de `~/Documents/fintoc/claude-config/skills/review-pr` aportó contexto para la revisión: intención antes del código, lectura fuera del diff y comentarios respetuosos. Sigue en su instalación original; la versión mantenida aquí se llama `code-review`.
 

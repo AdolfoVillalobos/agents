@@ -5,17 +5,13 @@ description: Turn an existing review into paste-ready line comments. Use when th
 
 # Review comments
 
-Write the comments a reviewer can paste. Design, defect hunting, and the ship decision stay in `code-review`, `review-design`, `review-qa`, and `review-readiness`. This skill formats surviving findings and leaves them as drafts.
+Write paste-ready drafts from findings that survived review.
 
 ## 1. Start from findings
 
 Use the review already in the conversation when it covers the same scope. Quote its base, head, and local changes.
 
-When no such review exists, read the [shared protocol](../code-review/references/review-protocol.md) and complete one investigation before drafting:
-
-- A general review follows [code-review](../code-review/SKILL.md).
-- A request for design, behavior, or merge readiness follows `review-design`, `review-qa`, or `review-readiness`.
-- A request for every pass runs design, then QA, then readiness, on the same pinned scope.
+When no such review exists, follow [code-review](../code-review/SKILL.md) for the requested scope and passes before drafting.
 
 Stop when that report is finished. Draft here. Keep one finding per root cause.
 
