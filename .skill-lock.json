@@ -410,18 +410,6 @@
       "module": "addyosmani",
       "localPath": "modules/addyosmani/skills/ci-cd-and-automation/SKILL.md"
     },
-    "addyosmani:code-review-and-quality": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "skillPath": "skills/code-review-and-quality/SKILL.md",
-      "sourceRef": "aeac41d4d005999432bb7312f7ff06383a91d59d",
-      "skillFolderHash": "2c0b966d411b0d64c4f44efdde30d5f6f3666f76",
-      "installedAt": "2026-10-24T23:48:39.361Z",
-      "updatedAt": "2026-10-24T23:48:39.361Z",
-      "module": "addyosmani",
-      "localPath": "modules/addyosmani/skills/code-review-and-quality/SKILL.md"
-    },
     "addyosmani:code-simplification": {
       "source": "addyosmani/agent-skills",
       "sourceType": "github",
@@ -673,19 +661,6 @@
       "updatedAt": "2026-10-24T23:48:39.361Z",
       "module": "addyosmani",
       "localPath": "modules/addyosmani/skills/using-agent-skills/SKILL.md"
-    },
-    "matt-pocock:code-review": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-11-01T01:30:08.000Z",
-      "module": "matt-pocock",
-      "localPath": "modules/matt-pocock/skills/code-review/SKILL.md",
-      "skillPath": "skills/engineering/code-review/SKILL.md",
-      "sourceRef": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
-      "skillFolderHash": "a8ef561571acbb611de8ff19ba6da75b197c63a8",
-      "updatedAt": "2026-11-01T01:30:08.000Z"
     },
     "matt-pocock:implement-spec": {
       "source": "mattpocock/skills",

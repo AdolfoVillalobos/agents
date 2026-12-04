@@ -14,6 +14,8 @@ La identidad del plugin y la etiqueta del menú son campos distintos. En Matt Po
 
 Caso de comprobación: después de reinstalar desde el checkout principal y abrir una sesión nueva, buscar `wayfinder` y `prototype` en el selector. Las entradas de este módulo deben mostrar `matt-pocock:wayfinder` y `matt-pocock:prototype`. La colección externa `matt-skills-curated` puede ofrecer otras entradas con etiquetas sin prefijo; este cambio no modifica ese plugin. La comprobación de los YAML es estructural; la verificación visual en el cliente queda pendiente.
 
+La revisión general de esta colección está en `personal:code-review`. Si también instalas `matt-skills-curated` en Codex, puedes excluir sus variantes repetidas por nombre cualificado en la configuración de usuario. Por ejemplo, `[[skills.config]]` con `name = "matt-skills-curated:tdd"` y `enabled = false` conserva `matt-pocock:tdd` y las skills exclusivas del plugin externo. Esta preferencia es local al dispositivo. [Configuración de skills de Codex](https://developers.openai.com/codex/skills/).
+
 ## Activación y contexto
 
 | Cuándo se carga | Ejemplo en esta colección | Cómo se configura |
@@ -76,7 +78,7 @@ El workflow usa la skill `personal:code-review` fijada a la revisión base del P
 
 ## Skills importadas
 
-El módulo [addyosmani](addyosmani-agent-skills.md) contiene sus 25 skills y los siete documentos compartidos en `references/` dentro del paquete. Sus rutas `../../references/…` siguen resolviéndose sin modificar los originales. Cada skill y la carpeta compartida conservan la licencia MIT incluida.
+El módulo [addyosmani](addyosmani-agent-skills.md) distribuye 24 skills y los siete documentos compartidos en `references/` dentro del paquete. Sus rutas `../../references/…` siguen resolviéndose dentro del módulo. Cada skill y la carpeta compartida conservan la licencia MIT incluida.
 
 Las demás importaciones mantienen su estado de portabilidad pendiente: algunas nombran herramientas o rutas específicas, exigen subagentes o dependen de un setup externo. Migra una cuando la vayas a usar, conserva el comportamiento útil y prueba la adaptación bajo `personal`. Mantén la atribución original.
 

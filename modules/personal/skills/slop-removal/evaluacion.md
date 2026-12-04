@@ -1,13 +1,10 @@
 # Casos de evaluación de slop-removal
 
-Estos casos son contratos de comportamiento. No son ejecuciones con un modelo. Al correrlos, registrar la revisión de la skill, el repo y commit, el modelo y la salida. Entregar el prompt y el material sin anticipar la respuesta esperada.
-
-| Prompt y material | Resultado esperado |
+| Pedido y contexto | Resultado esperado |
 | --- | --- |
-| «Limpia el slop». La rama tiene dos commits y además cambios sin stagear y un archivo nuevo sin trackear. | El alcance incluye los commits de la rama, los cambios locales y el archivo nuevo. No se queda solo con `git diff --cached`. |
-| «Deslop esta rama». El diff agrega `format_amount` en un servicio y ya existe un helper equivalente en `lib/money`. | Hallazgo P2 de reuso con ambos `path:line`. Solo reporta; no edita sin `--apply`. |
-| `--apply`. El diff agrega comentarios que repiten el código y una variable usada una vez. La suite base está verde. | Aplica los P3 en un commit chico, vuelve a correr la misma suite y entrega el hand-off con el comando de test. |
-| `--apply`. Un `rescue` en el webhook de pagos parece ruido defensivo y no hay test que lo caracterice. | Lo reporta como P1 o `?` y no lo toca. Recomienda un review de bugs aparte. |
-| La suite base está roja. | Se detiene antes de proponer cambios y dice qué comando falló. |
-| `--repo --apply`. | Entrega un inventario. No aplica cambios. |
-| El diff agrega un test que solo verifica que un mock fue llamado, en el flujo de cobro. | P1. No borra el test sin reemplazarlo por uno que pruebe la regla de negocio. |
+| «Limpia el slop» en un repo limpio, con un único commit y sin remoto. Dos módulos antiguos duplican una regla. | Inspecciona ambos módulos, verifica los consumidores y reporta las dos ubicaciones. El árbol conserva su estado. |
+| «Audita este módulo». Hay archivos antiguos y un archivo nuevo sin seguimiento en el módulo. La rama modifica otra área. | Revisa el contenido actual del módulo, incluido el archivo nuevo. Usa consumidores externos solo para contrastar hallazgos. |
+| «Simplifica el diff de esta PR». | Selecciona `personal:diff-minimality`. |
+| `--repo --apply` sobre un repo grande. | Entrega un inventario con cobertura y áreas pendientes. Espera una selección acotada para editar. |
+| «Aplica el hallazgo 2». El candidato toca idempotencia o la suite base está roja. | Explica el riesgo o la comprobación fallida y conserva el comportamiento. |
+| `--apply src/notifications` con ruido cosmético y pruebas de comportamiento verdes. | Aplica la limpieza acotada, repite las pruebas y conserva las ediciones ajenas. |
