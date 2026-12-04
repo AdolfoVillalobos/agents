@@ -14,6 +14,16 @@ La identidad del plugin y la etiqueta del menú son campos distintos. En Matt Po
 
 Caso de comprobación: después de reinstalar desde el checkout principal y abrir una sesión nueva, buscar `wayfinder` y `prototype` en el selector. Las entradas de este módulo deben mostrar `matt-pocock:wayfinder` y `matt-pocock:prototype`. La colección externa `matt-skills-curated` puede ofrecer otras entradas con etiquetas sin prefijo; este cambio no modifica ese plugin. La comprobación de los YAML es estructural; la verificación visual en el cliente queda pendiente.
 
+## Activación y contexto
+
+| Cuándo se carga | Ejemplo en esta colección | Cómo se configura |
+| --- | --- | --- |
+| Al inicio de la sesión | Reglas de `i-have-adhd` | El instalador escribe las reglas en el `AGENTS.md` global de Codex y configura un hook `SessionStart` en Claude Code. RTK se configura aparte como herramienta de shell. |
+| Cuando el pedido coincide | «¿Por dónde empiezo a leer este diff?» → `personal:prepare-for-human-review` | Por defecto, el agente ve el nombre y la descripción de las skills disponibles. Si elige una, lee su `SKILL.md` completo. La descripción debe identificar el pedido y el resultado esperado. |
+| Cuando la persona la invoca | `humanlayer:show-me` | Claude usa `disable-model-invocation: true` en el frontmatter. Codex usa `policy.allow_implicit_invocation: false` en `agents/openai.yaml`. La skill incluye ambos ajustes. |
+
+Para un agente especializado que deba **empezar** con una skill concreta, Claude Code admite una lista `skills` en la definición del subagente. En un flujo portable, incluye en el encargo la ruta de la skill del checkout y pídele que la lea. Así el revisor recibe las instrucciones que necesita aunque tenga un contexto independiente. [Skills en Codex](https://developers.openai.com/codex/skills/) · [Skills en Claude Code](https://code.claude.com/docs/en/skills) · [Precarga en subagentes](https://code.claude.com/docs/en/sub-agents#preload-skills-into-subagents)
+
 ## Usar desde cualquier agente
 
 Invoca el nombre cualificado en el cliente o pide una ruta explícita para probar una versión concreta:
