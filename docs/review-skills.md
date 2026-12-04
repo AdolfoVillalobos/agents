@@ -1,6 +1,6 @@
 # Revisiones especializadas
 
-Tres puntos de entrada para pedir una revisión concreta, y uno para redactar los comentarios, sin reemplazar `code-review`:
+`personal:code-review` selecciona el pase según el pedido. Los nombres anteriores de la tabla siguen disponibles para invocación manual.
 
 | Petición | Skill | Resultado |
 | --- | --- | --- |
@@ -9,7 +9,7 @@ Tres puntos de entrada para pedir una revisión concreta, y uno para redactar lo
 | «¿Está lista para merge y despliegue?» | `review-readiness` | Decisión condicionada a intención, compatibilidad y riesgo operativo |
 | «Déjame los comentarios para pegar» | `review-comments` | Borradores anclados a la línea, a partir de hallazgos que ya sobrevivieron |
 
-Para un pase completo se pueden pedir las tres primeras, secuencialmente sobre el mismo alcance, y después `review-comments` si hacen falta borradores. No se requieren agentes paralelos. La rúbrica compartida vive en `modules/personal/skills/code-review/references/review-protocol.md`; el comportamiento de la skill general `code-review` no cambia.
+Si se piden los tres pases, se ejecutan sobre el mismo alcance y se consolidan los hallazgos. La rúbrica y las tres guías viven en `modules/personal/skills/code-review/references/`.
 
 Mientras estos archivos estén solo en un worktree, evalúalos por su ruta explícita. Por ejemplo: «Lee `modules/personal/skills/review-qa/SKILL.md` de este checkout y úsala para revisar el repositorio indicado contra su base real». La instalación global puede contener otra versión. Las dependencias entre carpetas están descritas en [portabilidad](portability.md).
 

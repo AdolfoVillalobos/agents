@@ -1,9 +1,11 @@
 ---
 name: code-review
-description: Review a PR, branch, or working diff adversarially against its intent and repository conventions. Look for concrete failure cases, challenge each candidate finding against the surrounding code, and report supported defects separately from design suggestions. Use for PR reviews, second opinions, or requests to challenge an implementation.
+description: Review a PR, branch, or working diff. Use for a general code review or a focused pass on design, QA and regressions, or merge and rollout readiness. Verify each finding against the surrounding code.
 ---
 
 # Adversarial code review
+
+For a focused request, use the corresponding guide as the review procedure: [design and boundaries](references/review-design.md), [QA and regressions](references/review-qa.md), or [merge and rollout readiness](references/review-readiness.md). For several requested passes, keep the same scope and return one deduplicated report. For a general review, follow the procedure below.
 
 Try to falsify the implementation's claims, then try to falsify your own findings. Adversarial describes the investigation; comments to the author stay respectful and concrete. A review with no supported defects is a valid result.
 

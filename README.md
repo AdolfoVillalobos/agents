@@ -10,6 +10,7 @@ Instala la colección con `make install` desde el checkout principal. Las skills
 | Reducir complejidad | [personal:diff-minimality](modules/personal/skills/diff-minimality/SKILL.md) |
 | Saber por dónde empezar a leer un diff | [personal:prepare-for-human-review](modules/personal/skills/prepare-for-human-review/SKILL.md) |
 | Abrir una PR draft | [personal:create-pr](modules/personal/skills/create-pr/SKILL.md) |
+| Cuidar una PR con checks o revisiones pendientes | [personal:babysit-pr](modules/personal/skills/babysit-pr/SKILL.md) |
 | Dejar comentarios para pegar | [personal:review-comments](modules/personal/skills/review-comments/SKILL.md) |
 
 El [catálogo](docs/catalog.md) reúne las skills de los seis módulos. La [guía de activación](docs/portability.md#activación-y-contexto) explica cuáles se cargan al inicio, por el pedido o por su nombre.
