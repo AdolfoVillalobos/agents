@@ -1,0 +1,3 @@
+interface:
+  display_name: "Reduce PR Risk"
+  short_description: "Find why a PR is risky and propose ways to lower it"

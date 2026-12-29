@@ -1,0 +1,35 @@
+{
+  "PreToolUse": [
+    {
+      "matcher": "mcp__.*[Ll]inear.*",
+      "hooks": [{ "type": "command", "command": "linear-project-update-guard.sh" }]
+    },
+    {
+      "matcher": "Bash",
+      "hooks": [
+        { "type": "command", "command": "linear-project-update-guard.sh" },
+        { "type": "command", "command": "gh-pr-guard.sh", "if": "Bash(gh pr *)" },
+        { "type": "command", "command": "openapi-docs-review-reminder.sh", "if": "Bash(git push*)" },
+        {
+          "type": "command",
+          "command": "sorbet-and-lint-pre-push.sh",
+          "if": "Bash(git push*)",
+          "timeout": 180,
+          "statusMessage": "Running Sorbet and RuboCop before push..."
+        }
+      ]
+    }
+  ],
+  "WorktreeCreate": [
+    { "hooks": [{ "type": "command", "command": "create-worktree.sh" }] }
+  ],
+  "PostToolUse": [
+    {
+      "matcher": "Edit|Write|MultiEdit",
+      "hooks": [
+        { "type": "command", "command": "rubyfmt-on-edit.sh" },
+        { "type": "command", "command": "rubocop-on-edit.sh" }
+      ]
+    }
+  ]
+}
